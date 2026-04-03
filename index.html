@@ -281,7 +281,7 @@
       <div class="stat-chip active-all" id="chip-all" onclick="setStatusFilter('all')"><div class="sdot sdot-all"></div><span id="count-all">Barchasi</span></div>
       <div class="stat-chip" id="chip-1" onclick="setStatusFilter(1)"><div class="sdot sdot-blue"></div><span id="count-1">Jarayonda</span></div>
       <div class="stat-chip" id="chip-2" onclick="setStatusFilter(2)"><div class="sdot sdot-red"></div><span id="count-2">To'xtatilgan</span></div>
-      <div class="stat-chip" id="chip-3" onclick="setStatusFilter(3)"><div class="sdot sdot-gray"></div><span id="count-3">Muddati o'tgan</span></div>
+      <div class="stat-chip" id="chip-3" onclick="setStatusFilter(3)"><div class="sdot sdot-gray"></div><span id="count-3">Muzlatilgan</span></div>
     </div>
 
     <div class="filters">
@@ -334,13 +334,13 @@
       <div class="map-stats" id="map-stats">
         <div class="map-stat-pill"><span class="sdot sdot-blue"></span><span id="ms-blue">0</span> jarayonda</div>
         <div class="map-stat-pill"><span class="sdot sdot-red"></span><span id="ms-red">0</span> to'xtatilgan</div>
-        <div class="map-stat-pill"><span class="sdot sdot-gray"></span><span id="ms-gray">0</span> muddati o'tgan</div>
+        <div class="map-stat-pill"><span class="sdot sdot-gray"></span><span id="ms-gray">0</span> muzlatilgan</div>
       </div>
 
       <div class="map-legend">
         <div class="legend-item"><div class="legend-dot" style="background:#3b82f6"></div>Jarayonda</div>
         <div class="legend-item"><div class="legend-dot" style="background:var(--red)"></div>To'xtatilgan</div>
-        <div class="legend-item"><div class="legend-dot" style="background:var(--gray)"></div>Muddati o'tgan</div>
+        <div class="legend-item"><div class="legend-dot" style="background:var(--gray)"></div>Muzlatilgan</div>
       </div>
 
       <div class="map-locate-btn" onclick="locateMe()">📍</div>
@@ -386,7 +386,7 @@ let map=null, cluster=null;
 const STATUS = {
   1:{ label:'Jarayonda',            color:'blue',  emoji:'🔵' },
   2:{ label:"Qurilish to'xtatilgan",color:'red',   emoji:'🔴' },
-  3:{ label:"Muddati o'tgan",       color:'gray',  emoji:'⚫' },
+  3:{ label:"Muzlatilgan",       color:'gray',  emoji:'⚫' },
 };
 
 const REGIONS = {
